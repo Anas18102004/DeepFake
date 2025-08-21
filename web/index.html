@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI-Powered Deepfake Detection</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;600;800&family=Poppins:wght@300;600;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/web/styles.css" />
+    <meta name="theme-color" content="#0d0d0d" />
+  </head>
+  <body>
+    <canvas id="particles"></canvas>
+    <div class="bg-blob"></div>
+    <div class="bg-blob bg-2"></div>
+
+    <nav class="nav">
+      <div class="logo">Deepfake<span>AI</span></div>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#tech">Technology</a></li>
+      </ul>
+    </nav>
+
+    <header id="home" class="hero">
+      <div class="hero-content glass">
+        <h1 class="headline-gradient animate-gradient">AI‑Powered Deepfake Detection</h1>
+        <p class="subtext">Upload your image. Our AI model will instantly detect if it’s <strong>REAL</strong> or <strong>FAKE</strong>.</p>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="uploader glass" id="uploader">
+        <div id="dropzone" class="dropzone">
+          <input id="file-input" type="file" accept="image/png,image/jpeg,image/jpg" hidden />
+          <div class="dropzone-inner">
+            <div class="icon cloud">
+              <svg width="44" height="44" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M7 18H17C19.2091 18 21 16.2091 21 14C21 11.7909 19.2091 10 17 10C16.8362 10 16.675 10.0103 16.5169 10.0303C15.8425 7.73667 13.6681 6 11 6C8.23858 6 6 8.23858 6 11C6 11.1106 6.00391 11.2203 6.01158 11.329C4.28031 11.8139 3 13.4004 3 15.25C3 17.3211 4.67893 19 6.75 19H7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M12 12V21" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+                <path d="M8.5 15.5L12 12L15.5 15.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3>Drag & Drop your image</h3>
+            <p>or click to browse (JPG, JPEG, PNG)</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="status-card glass hidden" id="preview-section">
+        <div class="status-left">
+          <img id="preview-img" alt="preview" />
+        </div>
+        <div class="status-right">
+          <div id="result-icon" class="result-icon">•</div>
+          <div id="result" class="result">Waiting for prediction…</div>
+          <div class="progress-wrap">
+            <div class="progress-circle" id="confidence-circle" data-value="0">
+              <span id="confidence-text">0%</span>
+            </div>
+            <div class="progress-label">Confidence</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section glass">
+        <h2>About</h2>
+        <div class="accordion">
+          <button class="acc-btn">Mission</button>
+          <div class="acc-panel">
+            <p>We help users verify authenticity by detecting manipulated content using deep learning.</p>
+          </div>
+          <button class="acc-btn">How it works</button>
+          <div class="acc-panel">
+            <p>We resize images to 32×32, normalize, and classify using a TensorFlow/Keras model.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="tech" class="section glass">
+        <h2>Technology</h2>
+        <div class="tech-grid">
+          <div class="tech-card tilt">
+            <div class="tech-icon">🤖</div>
+            <div class="tech-title">TensorFlow/Keras</div>
+          </div>
+          <div class="tech-card tilt">
+            <div class="tech-icon">🔬</div>
+            <div class="tech-title">32×32 Preprocessing</div>
+          </div>
+          <div class="tech-card tilt">
+            <div class="tech-icon">⚡</div>
+            <div class="tech-title">Realtime Fetch API</div>
+          </div>
+          <div class="tech-card tilt">
+            <div class="tech-icon">🧪</div>
+            <div class="tech-title">Flask Backend</div>
+          </div>
+        </div>
+      </section>
+
+      
+    </main>
+
+    <script src="/web/script.js" defer></script>
+  </body>
+</html>
